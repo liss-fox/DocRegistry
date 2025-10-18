@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+resources/resources_rc.py
+configdb.ini
+last_credentials.ini
+output/
+dist/
+build/
+*.spec
+*.exe
+.DS_Store
+*.log
+venv/

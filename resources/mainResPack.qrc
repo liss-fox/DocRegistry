@@ -1,0 +1,5 @@
+<RCC>
+  <qresource prefix="images">
+    <file>ico/dropDownArrow.png</file>
+  </qresource>
+</RCC>
